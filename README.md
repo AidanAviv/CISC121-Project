@@ -147,7 +147,7 @@ The application accepts up to 30 stops per simulation. Crowd counts must be non-
 
 ## Render Link
 
-*Add the deployed application URL here once the application has been published on Render.*
+https://shuttle-stop-crowd-ranker.onrender.com/
 
 ## Testing
 
