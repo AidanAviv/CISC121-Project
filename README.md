@@ -166,7 +166,7 @@ The following test cases are intended to verify the algorithm, input validation,
 | Missing comma           | ARC 20                                    | Input rejected with an error message       |
 | Empty stop name         | , 20                                      | Input rejected with an error message       |
 
-The expected results are based on the intended algorithm and validation rules. These cases should be run against the application before submission, with actual results recorded if they differ.
+[See the tests here](https://youtu.be/12NC4W7-I5g?si=gVMyg5jEznj-kjtZ)
 
 ## Author & Acknowledgment
 
